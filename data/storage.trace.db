@@ -1,0 +1,6 @@
+2026-06-11 07:21:45.572618+03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table storage_entity (id uuid not null, [*]value varchar(255), primary key (id))"; expected "identifier"; SQL statement:
+create table storage_entity (id uuid not null, value varchar(255), primary key (id)) [42001-224]
+2026-06-11 07:22:36.101781+03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table storage_entity (id uuid not null, [*]value varchar(255), primary key (id))"; expected "identifier"; SQL statement:
+create table storage_entity (id uuid not null, value varchar(255), primary key (id)) [42001-224]
